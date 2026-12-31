@@ -1,2 +1,2 @@
-# AI-Notes-Android-
-Another goal was full offline functionality, because some meetings may be confidential and you don't want any information leaking onto the internet.
+# AI-Notes-Android
+AI Notes supports TinyASR models. It can be used to transcribe recorded meetings—that is, to convert audio to text. It can export transcripts to PDF, and everything works offline.
