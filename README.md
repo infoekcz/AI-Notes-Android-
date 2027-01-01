@@ -13,3 +13,5 @@ All Links:
 - Follow my Telegram: https://t.me/adolfpupikblog
 - https://infoek.cz/ai-notes-bez-internetu-prepise-rec-na-text-s-modely-od-telegramu-2026/
 - https://infoek.cz/modely-tinyasr-od-telegramu-jsou-jednickou-na-hugging-face-2026/
+
+[![Get it on Orion Store](https://raw.githubusercontent.com/RookieEnough/Orion-Store/main/assets/orion-badge.png)](https://rookieenough.github.io/Orion-Data/app/?id=ai-notes)
